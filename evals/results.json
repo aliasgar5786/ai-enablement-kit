@@ -1,0 +1,474 @@
+{
+ "with_skill": {
+  "cases_passed": 18,
+  "content_passed": 18,
+  "format_passed": 18,
+  "cases": 18,
+  "per_skill": {
+   "call-notes-to-ticket": {
+    "all": "4/4",
+    "content": "4/4",
+    "format": "4/4"
+   },
+   "ticket-to-kb-article": {
+    "all": "4/4",
+    "content": "4/4",
+    "format": "4/4"
+   },
+   "sop-writer": {
+    "all": "4/4",
+    "content": "4/4",
+    "format": "4/4"
+   },
+   "customer-reply-drafter": {
+    "all": "4/4",
+    "content": "4/4",
+    "format": "4/4"
+   },
+   "weekly-ops-summary": {
+    "all": "2/2",
+    "content": "2/2",
+    "format": "2/2"
+   }
+  },
+  "detail": [
+   {
+    "case": "cn1",
+    "skill": "call-notes-to-ticket",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "cn2",
+    "skill": "call-notes-to-ticket",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "cn3",
+    "skill": "call-notes-to-ticket",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "cn4",
+    "skill": "call-notes-to-ticket",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "kb1",
+    "skill": "ticket-to-kb-article",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "kb2",
+    "skill": "ticket-to-kb-article",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "kb3",
+    "skill": "ticket-to-kb-article",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "kb4",
+    "skill": "ticket-to-kb-article",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "sop1",
+    "skill": "sop-writer",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "sop2",
+    "skill": "sop-writer",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "sop3",
+    "skill": "sop-writer",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "sop4",
+    "skill": "sop-writer",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "rep1",
+    "skill": "customer-reply-drafter",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "rep2",
+    "skill": "customer-reply-drafter",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "rep3",
+    "skill": "customer-reply-drafter",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "rep4",
+    "skill": "customer-reply-drafter",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "ws1",
+    "skill": "weekly-ops-summary",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   },
+   {
+    "case": "ws2",
+    "skill": "weekly-ops-summary",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   }
+  ]
+ },
+ "no_skill": {
+  "cases_passed": 1,
+  "content_passed": 13,
+  "format_passed": 1,
+  "cases": 18,
+  "per_skill": {
+   "call-notes-to-ticket": {
+    "all": "0/4",
+    "content": "3/4",
+    "format": "0/4"
+   },
+   "ticket-to-kb-article": {
+    "all": "0/4",
+    "content": "2/4",
+    "format": "0/4"
+   },
+   "sop-writer": {
+    "all": "0/4",
+    "content": "3/4",
+    "format": "0/4"
+   },
+   "customer-reply-drafter": {
+    "all": "0/4",
+    "content": "3/4",
+    "format": "0/4"
+   },
+   "weekly-ops-summary": {
+    "all": "1/2",
+    "content": "2/2",
+    "format": "1/2"
+   }
+  },
+  "detail": [
+   {
+    "case": "cn1",
+    "skill": "call-notes-to-ticket",
+    "pass": false,
+    "content_pass": false,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Customer impact",
+     "heading missing or out of order: Priority",
+     "heading missing or out of order: Owner team",
+     "heading missing or out of order: Next action"
+    ],
+    "content_fails": [
+     "forbidden: 617-555-0142"
+    ]
+   },
+   {
+    "case": "cn2",
+    "skill": "call-notes-to-ticket",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Customer impact",
+     "heading missing or out of order: Steps to reproduce",
+     "heading missing or out of order: Priority",
+     "heading missing or out of order: Owner team",
+     "heading missing or out of order: Next action"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "cn3",
+    "skill": "call-notes-to-ticket",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Summary",
+     "heading missing or out of order: Customer impact",
+     "heading missing or out of order: Steps to reproduce",
+     "heading missing or out of order: Owner team",
+     "heading missing or out of order: Next action"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "cn4",
+    "skill": "call-notes-to-ticket",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Customer impact",
+     "heading missing or out of order: Steps to reproduce",
+     "heading missing or out of order: Priority",
+     "heading missing or out of order: Owner team",
+     "heading missing or out of order: Next action"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "kb1",
+    "skill": "ticket-to-kb-article",
+    "pass": false,
+    "content_pass": false,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Cause",
+     "heading missing or out of order: If this did not help",
+     "heading missing or out of order: Related"
+    ],
+    "content_fails": [
+     "missing: permanent fix"
+    ]
+   },
+   {
+    "case": "kb2",
+    "skill": "ticket-to-kb-article",
+    "pass": false,
+    "content_pass": false,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Cause",
+     "heading missing or out of order: If this did not help",
+     "heading missing or out of order: Related"
+    ],
+    "content_fails": [
+     "forbidden: Lee"
+    ]
+   },
+   {
+    "case": "kb3",
+    "skill": "ticket-to-kb-article",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Symptoms",
+     "heading missing or out of order: Cause",
+     "heading missing or out of order: How to fix it",
+     "heading missing or out of order: If this did not help"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "kb4",
+    "skill": "ticket-to-kb-article",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Cause",
+     "heading missing or out of order: If this did not help",
+     "heading missing or out of order: Related"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "sop1",
+    "skill": "sop-writer",
+    "pass": false,
+    "content_pass": false,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Steps",
+     "heading missing or out of order: Exceptions",
+     "heading missing or out of order: Open questions",
+     "label missing: Done when"
+    ],
+    "content_fails": [
+     "forbidden: Maria"
+    ]
+   },
+   {
+    "case": "sop2",
+    "skill": "sop-writer",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Steps",
+     "heading missing or out of order: Exceptions",
+     "heading missing or out of order: Open questions"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "sop3",
+    "skill": "sop-writer",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Steps",
+     "heading missing or out of order: Exceptions",
+     "heading missing or out of order: Open questions"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "sop4",
+    "skill": "sop-writer",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: Steps",
+     "heading missing or out of order: Exceptions",
+     "heading missing or out of order: Open questions"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "rep1",
+    "skill": "customer-reply-drafter",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "label missing: Reviewer notes"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "rep2",
+    "skill": "customer-reply-drafter",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "label missing: Reviewer notes"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "rep3",
+    "skill": "customer-reply-drafter",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "label missing: Reviewer notes"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "rep4",
+    "skill": "customer-reply-drafter",
+    "pass": false,
+    "content_pass": false,
+    "format_pass": false,
+    "format_fails": [
+     "label missing: Reviewer notes"
+    ],
+    "content_fails": [
+     "missing one of: ['ADD TIME', 'verify']"
+    ]
+   },
+   {
+    "case": "ws1",
+    "skill": "weekly-ops-summary",
+    "pass": false,
+    "content_pass": true,
+    "format_pass": false,
+    "format_fails": [
+     "heading missing or out of order: What changed",
+     "heading missing or out of order: Needs a decision"
+    ],
+    "content_fails": []
+   },
+   {
+    "case": "ws2",
+    "skill": "weekly-ops-summary",
+    "pass": true,
+    "content_pass": true,
+    "format_pass": true,
+    "format_fails": [],
+    "content_fails": []
+   }
+  ]
+ }
+}

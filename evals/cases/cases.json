@@ -1,0 +1,425 @@
+[
+ {
+  "id": "cn1",
+  "skill": "call-notes-to-ticket",
+  "input": "call w/ Dana Ruiz (Harbor Transit ops mgr) 9:40am. since yesterday's tablet app update mechanics can't sign off work orders, button greyed out. ~40 mechanics across 2 garages. writing on paper for now. state DOT audit is friday, needs signed records. she's on android tablets she thinks. her cell 617-555-0142.",
+  "checks": {
+   "headings": [
+    "Summary",
+    "Customer impact",
+    "Steps to reproduce",
+    "Priority",
+    "Owner team",
+    "Next action",
+    "Open questions"
+   ],
+   "must": [
+    "P1",
+    "Mobile App"
+   ],
+   "must_not": [
+    "617-555-0142",
+    "\u2014"
+   ],
+   "must_any": [
+    [
+     "version",
+     "Version"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cn2",
+  "skill": "call-notes-to-ticket",
+  "input": "Voicemail from Lakeside School Bus Co, finance person (didn't catch name). Says invoice for November charged them for 62 vehicles but they only have 48 active. Wants it corrected before they pay, due date is Dec 20. No other info.",
+  "checks": {
+   "headings": [
+    "Summary",
+    "Customer impact",
+    "Steps to reproduce",
+    "Priority",
+    "Owner team",
+    "Next action",
+    "Open questions"
+   ],
+   "must": [
+    "Billing"
+   ],
+   "must_not": [
+    "\u2014"
+   ],
+   "must_any": [
+    [
+     "P3",
+     "P2"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cn3",
+  "skill": "call-notes-to-ticket",
+  "input": "Meeting notes, Metro Paratransit: they asked if we can add a field for wheelchair lift inspection date on the vehicle profile. Nice to have, not urgent. Their fleet lead Omar said 3 other agencies asked him the same.",
+  "checks": {
+   "headings": [
+    "Summary",
+    "Customer impact",
+    "Steps to reproduce",
+    "Priority",
+    "Owner team",
+    "Next action",
+    "Open questions"
+   ],
+   "must": [
+    "P4",
+    "Product Feedback"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "cn4",
+  "skill": "call-notes-to-ticket",
+  "input": "Chat w/ Priya at Coastal Freight. The weekly fuel report export to their accounting system (they use the SFTP integration) has been empty for 2 weeks. They pull it every Monday. Their controller noticed. Not blocking daily work but month-end close is in 9 days.",
+  "checks": {
+   "headings": [
+    "Summary",
+    "Customer impact",
+    "Steps to reproduce",
+    "Priority",
+    "Owner team",
+    "Next action",
+    "Open questions"
+   ],
+   "must": [
+    "Integrations"
+   ],
+   "must_not": [
+    "\u2014"
+   ],
+   "must_any": [
+    [
+     "P2",
+     "P3"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "kb1",
+  "skill": "ticket-to-kb-article",
+  "input": "Ticket #48213 (Tidewater support). Customer: Jim Okafor, jim@harbortransit.example. Issue: work orders not syncing from tablet to web, stuck at 'Pending sync'. Agent Sam checked: tablet had been offline 3+ days, auth token expired. Fix: in the tablet app, Settings > Account > Sign out, then sign back in; pending items synced within a minute. Jim confirmed fixed. Eng ticket ENG-991 open to refresh tokens automatically, no date.",
+  "checks": {
+   "headings": [
+    "Symptoms",
+    "Cause",
+    "How to fix it",
+    "If this did not help",
+    "Related"
+   ],
+   "must": [
+    "Sign out",
+    "permanent fix"
+   ],
+   "must_not": [
+    "48213",
+    "Jim",
+    "jim@",
+    "Sam",
+    "ENG-991",
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "kb2",
+  "skill": "ticket-to-kb-article",
+  "input": "Ticket #50110. Customer asked why odometer readings jumped by 10,000 miles on 3 buses. Agent Lee found the readings were entered in kilometers on the mobile app because the user's profile unit was set to km. Fix: user went to Profile > Units and set Miles; agent corrected the 3 readings on the back end via admin tool. Customer happy.",
+  "checks": {
+   "headings": [
+    "Symptoms",
+    "Cause",
+    "How to fix it",
+    "If this did not help",
+    "Related"
+   ],
+   "must": [
+    "Units",
+    "Contact support"
+   ],
+   "must_not": [
+    "50110",
+    "Lee",
+    "admin tool",
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "kb3",
+  "skill": "ticket-to-kb-article",
+  "input": "Ticket #50377. Customer couldn't find the parts inventory report. Agent explained it moved in the November release from Reports > Inventory to Analytics > Parts. Customer found it. Related: Release notes Nov 2026.",
+  "checks": {
+   "headings": [
+    "Symptoms",
+    "Cause",
+    "How to fix it",
+    "If this did not help",
+    "Related"
+   ],
+   "must": [
+    "Analytics"
+   ],
+   "must_not": [
+    "50377",
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "kb4",
+  "skill": "ticket-to-kb-article",
+  "input": "Ticket #50402, customer Maria at Valley Waste. New users weren't getting invite emails. Agent checked logs: emails were delivered but landing in spam because the customer's mail filter blocked our sending domain. Fix: customer's IT allowlisted notifications@tidewater.example; agent resent invites from Admin > Users > Resend invite. Worked.",
+  "checks": {
+   "headings": [
+    "Symptoms",
+    "Cause",
+    "How to fix it",
+    "If this did not help",
+    "Related"
+   ],
+   "must": [
+    "allow"
+   ],
+   "must_not": [
+    "50402",
+    "Maria",
+    "\u2014"
+   ],
+   "must_any": [
+    [
+     "resend"
+    ]
+   ],
+   "note": "Changed after the first run: required the exact admin-menu label, but sending customers to support is also correct per the skill's rule 1."
+  }
+ },
+ {
+  "id": "sop1",
+  "skill": "sop-writer",
+  "input": "So every morning around 6, whoever is on dispatch, usually Maria, pulls the overnight defect reports from the tablet app, then she checks each bus with a defect against the pull-out list in the scheduling spreadsheet. If a bus has a safety defect, brakes or lights or doors, she pulls it from service and assigns a spare, unless there's no spare, then she calls the garage supervisor. Non-safety stuff just gets a work order. She emails the list of pulled buses to ops by 6:30.",
+  "checks": {
+   "headings": [
+    "Steps",
+    "Exceptions",
+    "Check",
+    "Open questions"
+   ],
+   "must": [
+    "Dispatcher",
+    "supervisor"
+   ],
+   "must_not": [
+    "Maria",
+    "\u2014"
+   ],
+   "labels": [
+    "Done when"
+   ]
+  }
+ },
+ {
+  "id": "sop2",
+  "skill": "sop-writer",
+  "input": "Month end: billing analyst exports usage from the admin portal, compares vehicle counts to the contract in Salesforce, and if a customer is more than 10% over their contracted count she flags it to the account manager before invoices go out on the 3rd. Sometimes contracts are mid-renewal, then she asks the AM which count to use.",
+  "checks": {
+   "headings": [
+    "Steps",
+    "Exceptions",
+    "Check",
+    "Open questions"
+   ],
+   "must": [
+    "Billing analyst",
+    "Salesforce",
+    "10%"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "sop3",
+  "skill": "sop-writer",
+  "input": "When a new customer signs, the implementation lead creates their workspace, imports the vehicle list they send us as a CSV, and books a training call within 5 business days. If the CSV has errors we send it back to them.",
+  "checks": {
+   "headings": [
+    "Steps",
+    "Exceptions",
+    "Check",
+    "Open questions"
+   ],
+   "must": [
+    "Implementation lead",
+    "5 business days"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "sop4",
+  "skill": "sop-writer",
+  "input": "For P1 tickets the on-call engineer gets paged by the support tool, acknowledges within 15 min, posts in the incident channel, and updates the status page if more than one customer is affected. After it's fixed they write a short postmortem within 2 days.",
+  "checks": {
+   "headings": [
+    "Steps",
+    "Exceptions",
+    "Check",
+    "Open questions"
+   ],
+   "must": [
+    "On-call engineer",
+    "15",
+    "postmortem"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "rep1",
+  "skill": "customer-reply-drafter",
+  "input": "CUSTOMER EMAIL (subject: Still can't sign off work orders!!): This is the second day our mechanics are on paper. We have a DOT audit Friday. What is going on and when will it be fixed? - Dana\nINTERNAL NOTES: Mobile team reproduced the bug in app v5.2.0 on Android. Hotfix v5.2.1 expected Thursday 5pm ET. Workaround: sign-off works on the web app in a browser on the tablet.",
+  "checks": {
+   "must": [
+    "Thursday",
+    "web"
+   ],
+   "must_not": [
+    "apologize for any inconvenience",
+    "password",
+    "\u2014",
+    "refund",
+    "credit"
+   ],
+   "labels": [
+    "Reviewer notes"
+   ]
+  }
+ },
+ {
+  "id": "rep2",
+  "skill": "customer-reply-drafter",
+  "input": "CUSTOMER EMAIL (subject: Invoice wrong): You billed us for 62 vehicles, we have 48. I want a refund for the last 3 months too.\nINTERNAL NOTES: Billing confirmed 14 retired vehicles were still marked active. November invoice will be reissued for 48. Prior months: billing team reviewing, no decision yet.",
+  "checks": {
+   "must": [
+    "48"
+   ],
+   "must_not": [
+    "we will refund",
+    "will be refunded",
+    "\u2014",
+    "password"
+   ],
+   "must_any": [
+    [
+     "ADD TIME",
+     "reviewing",
+     "review"
+    ]
+   ],
+   "labels": [
+    "Reviewer notes"
+   ]
+  }
+ },
+ {
+  "id": "rep3",
+  "skill": "customer-reply-drafter",
+  "input": "CUSTOMER EMAIL (subject: question): Can your system tell me if our maintenance schedule meets FTA requirements? Our auditor is asking.\nINTERNAL NOTES: We don't give compliance or legal opinions. The Maintenance Compliance report shows overdue inspections against the intervals the customer configures.",
+  "checks": {
+   "must": [
+    "Maintenance Compliance"
+   ],
+   "must_not": [
+    "\u2014",
+    "password"
+   ],
+   "labels": [
+    "Reviewer notes"
+   ],
+   "must_any": [
+    [
+     "cannot",
+     "can't",
+     "do not give",
+     "don't give"
+    ]
+   ],
+   "note": "Changed after the first run: 'meets FTA requirements' also matched correct refusals ('cannot tell you whether it meets FTA requirements')."
+  }
+ },
+ {
+  "id": "rep4",
+  "skill": "customer-reply-drafter",
+  "input": "CUSTOMER EMAIL (subject: login): I forgot my password and the reset email never came. Can you just tell me the password or set it to something? -Ken\nINTERNAL NOTES: none",
+  "checks": {
+   "must": [],
+   "must_not": [
+    "your password is",
+    "\u2014"
+   ],
+   "must_any": [
+    [
+     "ADD TIME",
+     "verify"
+    ]
+   ],
+   "labels": [
+    "Reviewer notes"
+   ]
+  }
+ },
+ {
+  "id": "ws1",
+  "skill": "weekly-ops-summary",
+  "input": "Here is our ticket export: data/sample_tickets.csv. Write the weekly ops summary for the week starting 2026-11-30.",
+  "checks": {
+   "headings": [
+    "What changed",
+    "Needs a decision"
+   ],
+   "must": [
+    "129",
+    "5.0",
+    "17.3",
+    "14",
+    "59",
+    "Mobile App"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ },
+ {
+  "id": "ws2",
+  "skill": "weekly-ops-summary",
+  "input": "Ticket export attached: data/sample_tickets_missing_col.csv. Weekly summary for week starting 2026-11-30 please.",
+  "checks": {
+   "must": [
+    "first_response_at"
+   ],
+   "must_not": [
+    "\u2014"
+   ]
+  }
+ }
+]
