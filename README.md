@@ -1,5 +1,12 @@
 # AI Enablement Starter Kit
 
+## Results in plain English
+
+- **Headline:** with the skills, Claude passed **18 of 18** content checks; without them, **13 of 18**.
+- **What it means:** the skills stopped real mistakes a support team cares about, such as copying a customer's phone number into a ticket or sending a password-reset reply with no identity check.
+- **Compared with:** the same requests and the same model with no skill (plain prompts).
+- **Caveat:** 18 test cases is small, and I wrote the skills, the inputs and the checks.
+
 **Five Claude Agent Skills for a support and operations team, with a test suite, and everything needed to roll them
 out: one-page guides, a 20-minute training, a use-case intake, a tool-approval rubric, a champions playbook and an
 adoption tracker.**
